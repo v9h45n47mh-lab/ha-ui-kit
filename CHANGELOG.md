@@ -1,3 +1,7 @@
+## 1.17.1 – 2026-11-28
+
+- Vergleichstabellen setzen die primäre Textfarbe ausdrücklich aus dem HA-Theme und bleiben auch im dunklen Theme lesbar.
+
 ## 1.17.0 – 2026-11-28
 
 - Gemeinsame Datumsnavigation mit unsichtbarer zugänglicher Beschriftung und mittig ausgerichteten Pfeilen.

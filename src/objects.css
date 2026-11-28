@@ -57,7 +57,7 @@ fieldset{border:0;padding:0;margin:0;min-width:0}legend,.field-label{font-size:1
 /* Report date and field comparisons: shared layout, theme and typography. */
 .fui-date-navigation{display:grid;grid-template-columns:40px minmax(0,180px) 40px;justify-content:space-between;align-items:center;gap:8px;margin:12px 0}
 .fui-comparison{container-type:inline-size;min-width:0;margin-top:8px}
-.fui-comparison table{width:100%;table-layout:fixed;border-collapse:collapse;font-size:13px;line-height:1.5}
+.fui-comparison table{color:var(--primary-text-color,#212121);width:100%;table-layout:fixed;border-collapse:collapse;font-size:13px;line-height:1.5}
 .fui-comparison-label{width:24%}
 .fui-comparison th,.fui-comparison td{padding:10px 12px;border-bottom:1px solid var(--divider-color,#e0e0e0);vertical-align:top;text-align:left;overflow-wrap:anywhere}
 .fui-comparison th:first-child{padding-left:0}.fui-comparison tr>:last-child{padding-right:0}
