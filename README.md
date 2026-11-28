@@ -1,6 +1,6 @@
 # HA UI Kit
 
-Gemeinsamer UI-Baukasten für unsere Home-Assistant-Integrationen. **Version 1.16.1**, visuelle Hauptvorlage: **Shutter Manager 1.5.2**.
+Gemeinsamer UI-Baukasten für unsere Home-Assistant-Integrationen. **Version 1.17.0**, visuelle Hauptvorlage: **Shutter Manager 1.5.2**.
 
 Der Baukasten legt Symbole, Farben, Schriftgrößen, Abstände, Navigation, kompakte Einstellungszeilen, Buttons, Schalter, Eingaben und Dialoge zentral fest. Jede Integration liefert dieselbe fest eingebundene Version mit. Es gibt keine zusätzliche HA-Integration, keinen CDN-Aufruf und keine Laufzeitabhängigkeit von diesem Repository.
 
@@ -99,3 +99,5 @@ Ab 1.15.0 bleibt die Radar-Karte weiß; stärkere Niederschläge erscheinen in d
 Ab 1.16.0: Vorschauauswahl für 1 oder 12 Stunden, Kennzeichnung von Modellvorhersagen und `bindRadarGestures` für Zwei-Finger-Zoom um die Kartenmitte.
 
 Ab 1.16.1 zeigt die Radar-Galerie eine durchgehende Zwölf-Stunden-Zeitleiste ohne Auswahlbuttons: erste Stunde 5-Minuten-Schritte, danach 30-Minuten-Schritte.
+
+Ab 1.17.0: `datePickerNavigation`, `comparisonTable` und optionale unsichtbare Eingabebeschriftungen. Die Vergleichstabelle richtet Alt/Neu auf schmalen Karten unter einem gemeinsamen Feldnamen aus.

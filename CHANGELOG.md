@@ -1,3 +1,9 @@
+## 1.17.0 – 2026-11-28
+
+- Gemeinsame Datumsnavigation mit unsichtbarer zugänglicher Beschriftung und mittig ausgerichteten Pfeilen.
+- Vergleichstabelle mit festen Spalten und ausreichenden Abständen; schmale Karten zeigen Feldnamen oberhalb der zwei Werte.
+- `field` unterstützt optional `hideLabel`; bisherige Eingaben bleiben unverändert.
+
 ## 1.16.1 – 2026-11-19
 
 - Durchgehende Radarvorschau ohne Auswahlbuttons in der Referenzgalerie. Zeitachse und Hinweis erläutern den automatischen Übergang von 5-Minuten-Schritten in der ersten Stunde zu 30-Minuten-Schritten danach.

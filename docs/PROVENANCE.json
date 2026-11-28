@@ -232,5 +232,14 @@
       ],
       "data": "Host-provided times and model flags; source decoding stays in integration"
     }
+  },
+  "reportComponents": {
+    "since": "1.17.0",
+    "source": "THG Historie user screenshots and correction on 2026-11-28",
+    "components": [
+      "datePickerNavigation",
+      "comparisonTable"
+    ],
+    "behaviour": "Host-provided dates and values; accessible hidden label, responsive shared comparison geometry"
   }
 }

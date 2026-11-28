@@ -141,6 +141,21 @@ export function statisticsTable({label='Statistik',columns,rows,totals}) {
   const cells=(values,tag)=>columns.map((col,i)=>`<${tag}${tag==='th'?' scope="col"':''}${col.align==='right'?' class="numeric"':''}>${escapeHtml(values[i])}</${tag}>`).join('');
   return `<div class="fui-statistics"><table aria-label="${escapeHtml(label)}"><thead><tr>${cells(columns.map(c=>c.label),'th')}</tr></thead><tbody>${rows.map(values=>`<tr>${cells(values,'td')}</tr>`).join('')}</tbody>${totals?`<tfoot><tr>${cells(totals,'td')}</tr></tfoot>`:''}</table></div>`;
 }
+/** Read-only comparison with shared wide and narrow layouts. */
+export function comparisonTable({label='Änderungen im Vergleich',fieldLabel='Angabe',beforeLabel='Alt',afterLabel='Neu',rows=[]}) {
+  const text=value=>value===undefined||value===null?'–':String(value);
+  const multiline=value=>escapeHtml(text(value)).replace(/\r\n?|\n/g,'<br>');
+  return `<div class="fui-comparison"><table role="table" aria-label="${escapeHtml(label)}"><colgroup><col class="fui-comparison-label"><col><col></colgroup><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">${escapeHtml(fieldLabel)}</th><th role="columnheader" scope="col">${escapeHtml(beforeLabel)}</th><th role="columnheader" scope="col">${escapeHtml(afterLabel)}</th></tr></thead><tbody role="rowgroup">${rows.map(item=>{
+    const changed=text(item.before)!==text(item.after);
+    return `<tr role="row"${changed?' class="is-changed"':''}><th role="rowheader" scope="row">${escapeHtml(item.label)}</th><td role="cell" class="fui-comparison-before">${multiline(item.before)}</td><td role="cell" class="fui-comparison-after"${changed?` aria-label="${escapeHtml('Geändert: '+text(item.after))}"`:''}>${changed?'<strong>':''}${multiline(item.after)}${changed?'</strong>':''}</td></tr>`;
+  }).join('')}</tbody></table></div>`;
+}
+
+/** Date input with a hidden accessible label, centred between arrows. */
+export function datePickerNavigation({id,label='Berichtstag',value,previousLabel='Vorheriger Tag',nextLabel='Nächster Tag',previousAction='previous-day',nextAction='next-day',disabled=false,previousDisabled=false,nextDisabled=false}) {
+  return `<div class="fui-date-navigation" role="group" aria-label="${escapeHtml(label+' wechseln')}">${iconButton({icon:'left',label:previousLabel,action:previousAction,disabled:disabled||previousDisabled})}${field({id,label,type:'date',value,hideLabel:true,disabled})}${iconButton({icon:'right',label:nextLabel,action:nextAction,disabled:disabled||nextDisabled})}</div>`;
+}
+
 export function dateNavigation({label,previousLabel='Vorherige Woche',nextLabel='Nächste Woche',todayLabel='Heute',previousAction='previous-period',nextAction='next-period',todayAction='today',disabled=false,previousDisabled=false,nextDisabled=false,todayDisabled=false}) {
   return `<div class="week">${iconButton({icon:'left',label:previousLabel,action:previousAction,disabled:disabled||previousDisabled})}<strong>${escapeHtml(label)}</strong>${button({label:todayLabel,action:todayAction,disabled:disabled||todayDisabled})}${iconButton({icon:'right',label:nextLabel,action:nextAction,disabled:disabled||nextDisabled})}</div>`;
 }

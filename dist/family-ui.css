@@ -117,6 +117,33 @@ fieldset{border:0;padding:0;margin:0;min-width:0}legend,.field-label{font-size:1
 .fui-account-metric-description{font-size:11px;line-height:1.35;color:var(--secondary-text-color,#727272);overflow-wrap:anywhere}
 .active .fui-account-metric-reading{color:var(--primary-color,#03a9f4)}
 
+/* Report date and field comparisons: shared layout, theme and typography. */
+.fui-date-navigation{display:grid;grid-template-columns:40px minmax(0,180px) 40px;justify-content:space-between;align-items:center;gap:8px;margin:12px 0}
+.fui-comparison{container-type:inline-size;min-width:0;margin-top:8px}
+.fui-comparison table{width:100%;table-layout:fixed;border-collapse:collapse;font-size:13px;line-height:1.5}
+.fui-comparison-label{width:24%}
+.fui-comparison th,.fui-comparison td{padding:10px 12px;border-bottom:1px solid var(--divider-color,#e0e0e0);vertical-align:top;text-align:left;overflow-wrap:anywhere}
+.fui-comparison th:first-child{padding-left:0}.fui-comparison tr>:last-child{padding-right:0}
+.fui-comparison thead th{font-size:12px;font-weight:500;color:var(--secondary-text-color,#727272)}
+.fui-comparison tbody th{font-size:12px;font-weight:400;color:var(--secondary-text-color,#727272);overflow-wrap:normal;word-break:normal}
+.fui-comparison td+td{border-left:1px solid var(--divider-color,#e0e0e0)}
+.fui-comparison-before{color:var(--secondary-text-color,#727272)}
+.fui-comparison-after strong{font-weight:600}
+.fui-comparison .is-changed .fui-comparison-after{background:color-mix(in srgb,var(--primary-color,#03a9f4) 7%,transparent)}
+.fui-comparison tbody tr:last-child>*{border-bottom:0}
+@container (max-width:480px){
+  .fui-comparison colgroup{display:none}
+  .fui-comparison thead,.fui-comparison tbody{display:block}
+  .fui-comparison thead tr,.fui-comparison tbody tr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+  .fui-comparison thead th:first-child{display:none}
+  .fui-comparison thead th{padding:8px 10px}
+  .fui-comparison thead th:nth-child(2){padding-left:0}
+  .fui-comparison tbody th{grid-column:1/-1;padding:12px 0 4px;border-bottom:0}
+  .fui-comparison tbody td{padding:6px 10px 12px}
+  .fui-comparison tbody td:nth-child(2){padding-left:0}
+  .fui-comparison tbody tr:last-child td{border-bottom:0}
+}
+
 /* Energy displays: shared theme tokens, geometry and chart interaction. */
 .fui-energy-flow,.fui-series-chart{--energy-solar:var(--warning-color,#ff9800);--energy-grid:var(--primary-color,#03a9f4);--energy-home:var(--energy-home-color,#26a69a);--energy-battery:var(--success-color,#43a047);--energy-export:var(--energy-export-color,#9575cd);--energy-charge:var(--energy-charge-color,#ec407a)}
 .fui-energy-flow{position:relative;width:100%;max-width:620px;margin:0 auto 16px;aspect-ratio:500/390}.fui-energy-flow>svg{display:block;width:100%;height:100%}

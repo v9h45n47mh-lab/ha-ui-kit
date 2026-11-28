@@ -17,8 +17,8 @@ test('untrusted labels, values and attributes cannot inject markup',()=>{
   assert.throws(()=>iconButton({icon:'edit',label:'Edit',action:'edit',data:{action:'override'}}));
 });
 
-test('one canonical settings icon and accessible navigation',()=>{
-  assert.match(UI_VERSION,/^1\.16\.\d+$/);
+test('one canonical settings icon and accessible navigation',async()=>{
+  assert.equal(UI_VERSION,JSON.parse(await readFile(new URL('../package.json',import.meta.url),'utf8')).version);
   assert.throws(()=>icon('toString'));
   assert.throws(()=>iconButton({icon:'edit',action:'edit'}));
   const nav=navigation({label:'Card',items:[{id:'overview',label:'Overview'}],active:'settings'});
