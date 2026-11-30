@@ -236,3 +236,10 @@ Ab 1.16.1 wird die durchgehende Radarvorschau mit `horizon:12` und `horizonChoic
 ## Berichtsnavigation und Vergleich ab 1.17.0
 
 Für eine Datumsauswahl zwischen Tagespfeilen `datePickerNavigation` verwenden. Keine sichtbare Beschriftung oder lokale Abstandsüberschreibung ergänzen. `comparisonTable` richtet Alt-/Neu-Werte gemeinsam aus und passt sich der tatsächlichen Containerbreite an. Datenvergleich, Datumsberechnung und HA-Dienste bleiben im Host.
+
+
+## Essensbeteiligung ab 1.18.0
+
+`meal` und `meal-off` sind gemeinsame 20-px-Bestecksymbole in unveränderten Symbolbuttons mit mindestens 40 × 40 px Bedienfläche. `iconButton({…, pressed: true})` meldet den Umschaltzustand per `aria-pressed`; ohne diese Option bleibt die bisherige Ausgabe erhalten. Beschriftung und Aktion bestimmt die Integration.
+
+`weekCalendar` akzeptiert optional `count` (Standard 7) und `readOnly` (Standard false). `entries` können für ungeplante Tage Hinweise/Aktionen enthalten; nur ein nichtleerer Titel gilt als geplanter Eintrag. `description` und `detail` sind getrennte, escapte Textzeilen. `actions: ""` unterdrückt die Standardaktion. `readOnly` entfernt alle Kalenderaktionen, lässt aber Rezeptlinks bestehen. Fachliche Beteiligung und Berechtigungen liegen im Host.

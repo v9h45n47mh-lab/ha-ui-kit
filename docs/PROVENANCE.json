@@ -36,7 +36,9 @@
     "menu",
     "skip-once",
     "reschedule",
-    "drag"
+    "drag",
+    "meal",
+    "meal-off"
   ],
   "notes": "Shared visual values and source SVGs extracted; no shutter control or sensor logic included.",
   "sourceTextControls": {
@@ -241,5 +243,18 @@
       "comparisonTable"
     ],
     "behaviour": "Host-provided dates and values; accessible hidden label, responsive shared comparison geometry"
+  },
+  "mealParticipation": {
+    "since": "1.18.0",
+    "source": "Essensplaner user request 2026-11-30",
+    "icons": [
+      "meal",
+      "meal-off"
+    ],
+    "components": [
+      "weekCalendar",
+      "iconButton"
+    ],
+    "behaviour": "Host owns identity, attendance, storage and permissions; UI Kit owns shared icons and markup."
   }
 }

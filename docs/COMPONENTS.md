@@ -239,3 +239,10 @@ Ab 1.16.1 wird die durchgehende Radarvorschau mit `horizon:12` und `horizonChoic
 `comparisonTable({label,fieldLabel,beforeLabel,afterLabel,rows:[{label,before,after}]})` escaped alle Werte, erhält Zeilenumbrüche und hebt geänderte neue Werte hervor. Desktop: drei feste Spalten mit Abständen. Schmale Container bis 480 px: Feldname über zwei gleich breiten Alt-/Neu-Spalten. `statisticsTable` bleibt unverändert.
 
 `field({hideLabel:true,...})` blendet nur die sichtbare Beschriftung aus. Die native Label-Zuordnung bleibt erhalten. Herkunft: THG-Historie-Korrektur anhand der Nutzerreferenz vom 28.11.2026.
+
+
+## Essensbeteiligung ab 1.18.0
+
+`meal` und `meal-off` sind gemeinsame 20-px-Bestecksymbole in unveränderten Symbolbuttons mit mindestens 40 × 40 px Bedienfläche. `iconButton({…, pressed: true})` meldet den Umschaltzustand per `aria-pressed`; ohne diese Option bleibt die bisherige Ausgabe erhalten. Beschriftung und Aktion bestimmt die Integration.
+
+`weekCalendar` akzeptiert optional `count` (Standard 7) und `readOnly` (Standard false). `entries` können für ungeplante Tage Hinweise/Aktionen enthalten; nur ein nichtleerer Titel gilt als geplanter Eintrag. `description` und `detail` sind getrennte, escapte Textzeilen. `actions: ""` unterdrückt die Standardaktion. `readOnly` entfernt alle Kalenderaktionen, lässt aber Rezeptlinks bestehen. Fachliche Beteiligung und Berechtigungen liegen im Host.

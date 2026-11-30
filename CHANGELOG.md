@@ -1,3 +1,8 @@
+## 1.18.0 – 2026-11-30
+
+- Gemeinsame Bestecksymbole `meal` / `meal-off` für Essenszusagen und Abmeldungen. Symbolbuttons unterstützen optional `pressed` mit zugänglichem Zustand.
+- Kalender unterstützen variable Tagesanzahl, schreibgeschützte Einträge und eine zweite Beschreibungszeile. Auch noch ungeplante Tage können Hinweise und eigene Aktionen anzeigen; explizit leere Aktionen bleiben leer.
+
 ## 1.17.1 – 2026-11-28
 
 - Vergleichstabellen setzen die primäre Textfarbe ausdrücklich aus dem HA-Theme und bleiben auch im dunklen Theme lesbar.

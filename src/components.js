@@ -41,9 +41,9 @@ export function programOrderButtons({programId,index,count,action='move-program'
   return `<div class="program-order">${orderHandle({id:programId,index,count,action,disabled,group,label:dragLabel})}</div>`;
 }
 
-export function iconButton({icon: name, label, action, disabled = false, danger = false, data = {}, desktopOnly = false}) {
+export function iconButton({icon: name, label, action, disabled = false, danger = false, data = {}, desktopOnly = false, pressed}) {
   if (!label) throw new TypeError('Icon buttons require a label');
-  return `<button type="button" class="edit-button${danger ? ' danger' : ''}${desktopOnly ? ' desktop-only' : ''}"${actionAttrs(action, data)} aria-label="${escapeHtml(label)}" title="${escapeHtml(label)}"${disabled ? ' disabled' : ''}>${icon(name)}</button>`;
+  return `<button type="button" class="edit-button${danger ? ' danger' : ''}${desktopOnly ? ' desktop-only' : ''}"${actionAttrs(action, data)} aria-label="${escapeHtml(label)}" title="${escapeHtml(label)}"${pressed === undefined ? '' : ` aria-pressed="${Boolean(pressed)}"`}${disabled ? ' disabled' : ''}>${icon(name)}</button>`;
 }
 
 export function navigation({label, items, active, settings = true, help = true, settingsLabel = 'Einstellungen', helpLabel = 'Anleitung', actions = []}) {
