@@ -15,7 +15,10 @@ const server=http.createServer((req,res)=>{const pathname=new URL(req.url,'http:
   await page.goto(url);const gallery=page.locator('family-ui-gallery');await gallery.locator('#recurrence .recurrence-hint').waitFor();
   const energyChart=gallery.locator('#energy-example-chart .fui-chart-svg');await energyChart.focus();await energyChart.press('ArrowRight');assert.ok((await gallery.locator('#energy-example-chart .fui-chart-inspector').innerText()).includes('PV'));
   const last=()=>gallery.evaluate(el=>el.events.at(-1));
-  assert.equal(await gallery.locator('.gallery-block').count(),22,'Every catalogue section renders');
+  assert.equal(await gallery.locator('.gallery-block').count(),23,'Every catalogue section renders');
+  assert.equal(await gallery.locator('#meal-participation [data-icon="meal"]').count(),1);
+  assert.equal(await gallery.locator('#meal-participation [data-icon="meal-off"]').count(),1);
+  assert.equal(await gallery.getByRole('button',{name:'Ich esse wieder mit',exact:true}).getAttribute('aria-pressed'),'true');
   assert.equal(await gallery.locator('#accounts .fui-account-tile').count(),2,'Shared account tiles appear in the catalogue');
   assert.equal(await gallery.getByRole('button',{name:'+ Programm',exact:true}).textContent(),'+ Programm');
   assert.equal(await gallery.getByRole('button',{name:'Hausarbeit',exact:true}).locator('svg').count(),1);
@@ -98,7 +101,7 @@ const server=http.createServer((req,res)=>{const pathname=new URL(req.url,'http:
       assert.equal(await gallery.evaluate(el=>el.scrollWidth<=el.clientWidth),true,`No card overflow at ${width} ${mode}`);
       const sort=gallery.locator('#programs .program-order');assert.equal(await sort.isVisible(),true);
       if(width>600)assert.equal(await sort.locator('button').first().evaluate(el=>getComputedStyle(el).color),'rgb(3, 169, 244)');
-      for(const id of ['buttons','selection','ranges','dates','programs','calendar'])await gallery.locator('#'+id).screenshot({path:path.join(root,`test-results/gallery-${id}-${width}-${mode}.png`)});
+      for(const id of ['buttons','selection','ranges','dates','programs','calendar','meal-participation'])await gallery.locator('#'+id).screenshot({path:path.join(root,`test-results/gallery-${id}-${width}-${mode}.png`)});
     }
   }
   assert.deepEqual(errors,[]);console.log('All catalogue objects passed in desktop/mobile and light/dark themes');
