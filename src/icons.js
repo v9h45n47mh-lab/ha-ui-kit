@@ -1,5 +1,6 @@
 // Source paths: Shutter Manager 1.4.0. See docs/PROVENANCE.json.
 const ICON_PATHS = Object.freeze({
+  "journey-statistics": '<path d="M3 3v18h18M7 17v-5m5 5V6m5 11V9"/>',
   "meal": '<path d="M5 3v6m-2-6v4a2 2 0 0 0 4 0V3M5 9v12M17 3c-3 3-3 7 0 8h2V3h-2Zm2 8v10"/>',
   "meal-off": '<path d="M5 3v4m-2-4v4a2 2 0 0 0 2 2m0 3v9M17 3c-2 2-3 5-2 7m4-7v11m0 4v3M3 3l18 18"/>',
   "weather": '<circle cx="8" cy="8" r="4"/><path d="M8 1v2M1 8h2M3 3l1.5 1.5M16 6a5 5 0 0 0-9 4 4 4 0 0 0 0 8h11a4 4 0 1 0-2-7"/>',

@@ -152,3 +152,5 @@ Ab 1.16.1 wird die durchgehende Radarvorschau mit `horizon:12` und `horizonChoic
 `meal` und `meal-off` sind gemeinsame 20-px-Bestecksymbole in unveränderten Symbolbuttons mit mindestens 40 × 40 px Bedienfläche. `iconButton({…, pressed: true})` meldet den Umschaltzustand per `aria-pressed`; ohne diese Option bleibt die bisherige Ausgabe erhalten. Beschriftung und Aktion bestimmt die Integration.
 
 `weekCalendar` akzeptiert optional `count` (Standard 7) und `readOnly` (Standard false). `entries` können für ungeplante Tage Hinweise/Aktionen enthalten; nur ein nichtleerer Titel gilt als geplanter Eintrag. `description` und `detail` sind getrennte, escapte Textzeilen. `actions: ""` unterdrückt die Standardaktion. `readOnly` entfernt alle Kalenderaktionen, lässt aber Rezeptlinks bestehen. Fachliche Beteiligung und Berechtigungen liegen im Host.
+
+Das Balkendiagramm `journey-statistics` öffnet die Statistik beobachteter Verbindungen.
