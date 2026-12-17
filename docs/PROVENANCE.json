@@ -256,5 +256,10 @@
       "iconButton"
     ],
     "behaviour": "Host owns identity, attendance, storage and permissions; UI Kit owns shared icons and markup."
+  },
+  "timerIcon": {
+    "source": "Original shared stopwatch icon for Light Manager countdown programs",
+    "path": "src/icons.js",
+    "icon": "timer"
   }
 }

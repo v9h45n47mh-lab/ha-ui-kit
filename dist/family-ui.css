@@ -61,6 +61,9 @@ input[type=checkbox]{width:18px;height:18px;accent-color:var(--primary-color,#03
 
 .fui-navigation-actions{display:flex;align-items:center;flex-shrink:0}
 
+/* Four primary tabs plus help and settings on narrow phone displays. */
+@media(max-width:360px){.fui-compact-nav .icon-tab{width:40px;padding:8px!important}.fui-compact-nav nav{padding:0 2px}.fui-compact-nav .settings-button{width:40px}}
+
 /* Geometry follows the source priority documented in COMPONENTS.md. */
 .fui-account-tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 .fui-account-tile{aspect-ratio:1/1;min-width:0;min-height:0;position:relative;display:block;padding:16px;border:1px solid var(--divider-color,#e0e0e0);border-radius:var(--ha-card-border-radius,12px);background:var(--ha-card-background,var(--card-background-color,#fff));overflow:hidden}

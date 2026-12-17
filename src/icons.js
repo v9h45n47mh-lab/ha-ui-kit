@@ -23,6 +23,7 @@ const ICON_PATHS = Object.freeze({
   "skip-once": "<path d=\"m6 5 10 7-10 7V5ZM19 5v14\"/>",
   "restore-schedule": "<path d=\"M3 11a9 9 0 1 1 3 8M3 4v7h7M12 7v5l3 2\"/>" ,
   "reschedule": "<circle cx=\"10\" cy=\"10\" r=\"7\"/><path d=\"M10 6v4l3 2m1 6h7m-3-3 3 3-3 3\"/>",
+  "timer": '<circle cx="12" cy="14" r="8"/><path d="M9 2h6m-3 0v4m5 1 2-2M12 9v5l-3 2"/>',
   "schedule": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 6v6l4 2\"/>",
   "sensors": "<circle cx=\"12\" cy=\"12\" r=\"3\"/><path d=\"M6.3 6.3a8 8 0 0 0 0 11.4m11.4-11.4a8 8 0 0 1 0 11.4M3.5 3.5a12 12 0 0 0 0 17m17-17a12 12 0 0 1 0 17\"/>",
   "success": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"m7 12 3 3 7-7\"/>",

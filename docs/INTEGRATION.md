@@ -245,3 +245,7 @@ Für eine Datumsauswahl zwischen Tagespfeilen `datePickerNavigation` verwenden. 
 `weekCalendar` akzeptiert optional `count` (Standard 7) und `readOnly` (Standard false). `entries` können für ungeplante Tage Hinweise/Aktionen enthalten; nur ein nichtleerer Titel gilt als geplanter Eintrag. `description` und `detail` sind getrennte, escapte Textzeilen. `actions: ""` unterdrückt die Standardaktion. `readOnly` entfernt alle Kalenderaktionen, lässt aber Rezeptlinks bestehen. Fachliche Beteiligung und Berechtigungen liegen im Host.
 
 Das Balkendiagramm `journey-statistics` öffnet die Statistik beobachteter Verbindungen.
+
+Für Countdown-Programme nutzt die Navigation `{id:"timers",label:"Timer",icon:"timer"}`. Start und Stopp verwenden die gemeinsamen Symbolbuttons mit `media-play` und `media-stop`; die Laufzeit- und Geräteverwaltung bleibt in der Integration.
+
+Für vier primäre Tabs kann `navigation({…,compact:true})` die gemeinsame mobile Verdichtung bis 360 px aktivieren.

@@ -248,3 +248,5 @@ Ab 1.16.1 wird die durchgehende Radarvorschau mit `horizon:12` und `horizonChoic
 `weekCalendar` akzeptiert optional `count` (Standard 7) und `readOnly` (Standard false). `entries` können für ungeplante Tage Hinweise/Aktionen enthalten; nur ein nichtleerer Titel gilt als geplanter Eintrag. `description` und `detail` sind getrennte, escapte Textzeilen. `actions: ""` unterdrückt die Standardaktion. `readOnly` entfernt alle Kalenderaktionen, lässt aber Rezeptlinks bestehen. Fachliche Beteiligung und Berechtigungen liegen im Host.
 
 Das Balkendiagramm `journey-statistics` öffnet die Statistik beobachteter Verbindungen.
+
+Countdown-Navigation: `icon("timer")` beziehungsweise `navigation` mit `icon:"timer"`, neu für Light Manager. Aktionsbuttons verwenden `media-play` und `media-stop`.

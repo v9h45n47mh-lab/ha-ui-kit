@@ -103,3 +103,12 @@ test('navigation exposes a canonical refresh icon without changing default navig
   assert.match(nav,/aria-label="Aktualisieren"/);
   assert.ok(!navigation({label:'Views',items:[],active:''}).includes('fui-navigation-actions'));
 });
+
+test('timer icon and optional compact four-tab navigation are shared',()=>{
+  assert.ok(ICON_NAMES.includes('timer'));
+  assert.notEqual(icon('timer'),icon('schedule'));
+  const html=navigation({label:'Lighting',items:[{id:'timers',label:'Timer',icon:'timer'}],active:'timers',compact:true});
+  assert.match(html,/class="card-top fui-compact-nav"/);
+  assert.match(html,/aria-label="Timer"/);
+  assert.match(html,/data-icon="timer"/);
+});

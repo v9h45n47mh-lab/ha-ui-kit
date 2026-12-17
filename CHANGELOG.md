@@ -1,3 +1,7 @@
+## 1.18.2 – 2026-12-17
+
+- Neues gemeinsames Stoppuhrsymbol `timer` für manuell gestartete Countdown-Programme. Optionale kompakte Navigation für vier Inhaltstabs auf schmalen Mobilgeräten. Start und Stopp verwenden `media-play` und `media-stop`.
+
 ## 1.18.0 – 2026-11-30
 
 - Gemeinsame Bestecksymbole `meal` / `meal-off` für Essenszusagen und Abmeldungen. Symbolbuttons unterstützen optional `pressed` mit zugänglichem Zustand.
